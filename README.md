@@ -1,5 +1,3 @@
-# arduino-smart-system
-
 # Arduino Smart Sensor System
 
 Reads sensor data and activates an LED automatically.
